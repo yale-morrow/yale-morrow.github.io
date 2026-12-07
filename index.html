@@ -1,95 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yale | Projects</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yale Morrow — Finance &amp; CS</title>
+  <meta name="description" content="Yale Morrow — Finance major who likes computer science, programming, and building practical tools around markets, fitness, and self-hosting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <!-- Background Blobs -->
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="dot"></span>
+        <span class="mono">YM // 2026</span>
+      </div>
+      <nav class="nav mono">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="https://github.com/yale-morrow" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:yalemorrow@gmail.com" class="cta">Contact</a>
+      </nav>
+    </header>
 
-    <div class="glass-container">
-        <header>
-            <h1>Yale</h1>
-            <p class="subtitle">CS Student • HTML/CSS • Python • C#</p>
-            <div class="social-links">
-                <a href="https://github.com/yale-morrow" target="_blank">GitHub</a>
-                <a href="mailto:yalemorrow@gmail.com">Contact</a>
+    <main>
+      <section class="hero">
+        <div class="eyebrow mono">FINANCE MAJOR · PROGRAMMER · BUILDER</div>
+        <h1>Yale Morrow</h1>
+        <p class="lead">
+          I'm a Finance major at Saint Martin's University who really enjoys computer science and programming.
+          Mostly I build practical tools for myself around markets, fitness, and self-hosting.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">See What I've Built</a>
+          <a href="https://github.com/yale-morrow" target="_blank" rel="noopener" class="btn">GitHub Profile &rarr;</a>
+        </div>
+      </section>
+
+      <section id="about" class="panel">
+        <div class="panel-head mono">
+          <span>01 / ABOUT</span>
+          <span>SAINT MARTIN'S UNIVERSITY</span>
+        </div>
+        <p class="about-copy">
+          I like understanding how things actually work under the hood—whether that's market mechanics and
+          after-cost trading math, or running my own servers with minimal dependencies. Outside of finance
+          coursework, I spend my time writing Python, TypeScript, and SQL to solve everyday problems I care about.
+        </p>
+      </section>
+
+      <section id="projects" class="projects-wrap">
+        <div class="section-head">
+          <span class="mono">02 / PROJECTS</span>
+          <span class="mono muted">PUBLIC ON GITHUB</span>
+        </div>
+        <div class="grid">
+          <article class="card featured">
+            <div class="card-top mono">
+              <span class="badge">FLAGSHIP</span>
+              <span>PYTHON · SQLITE · GEMINI</span>
             </div>
-        </header>
+            <h2>YM // Console</h2>
+            <p>
+              My personal all-in-one dashboard and paper-trading sandbox in pure standard-library Python and SQLite
+              (&lt; 30 MB RAM). Tracks simulated SPY/ETF strategies, SEC filings, workouts &amp; WHOOP recovery,
+              and live PC/laptop stats on a small Linux VPS.
+            </p>
+            <div class="card-foot">
+              <div class="tags mono">
+                <span>Python</span>
+                <span>SQLite</span>
+                <span>Tailscale</span>
+                <span>Self-Hosted</span>
+              </div>
+              <a href="https://github.com/yale-morrow/ym-console" target="_blank" rel="noopener" class="link mono">View Code &rarr;</a>
+            </div>
+          </article>
 
-        <main>
-            <section class="glass-card" id="about">
-                <h2>About Me</h2>
-                <p>Computer Science student at Saint Martin's University with strong proficiency in <strong>HTML, CSS, Python, and C#</strong>. Experienced building full-stack web applications from the ground up, including an AI-integrated productivity dashboard and a structured note-taking app. Both were designed, built, and deployed independently. Comfortable across the stack but primarily front-end and always looking to build something useful. Currently learning Qiskit for quantum software developemnt.
+          <article class="card">
+            <div class="card-top mono">
+              <span class="badge">PRIVACY</span>
+              <span>FASTAPI · DOCKER · CADDY</span>
+            </div>
+            <h2>ClearDNS Pro</h2>
+            <p>
+              A private, self-hosted DNS-over-HTTPS (DoH) resolver and iPhone profile manager with per-device
+              token auth and zero-history defaults.
+            </p>
+            <div class="card-foot">
+              <div class="tags mono">
+                <span>FastAPI</span>
+                <span>Docker</span>
+                <span>Caddy</span>
+              </div>
+              <a href="https://github.com/yale-morrow/cleardns-pro" target="_blank" rel="noopener" class="link mono">View Code &rarr;</a>
+            </div>
+          </article>
 
-</p>
-            </section>
+          <article class="card">
+            <div class="card-top mono">
+              <span class="badge">ANALYTICS</span>
+              <span>NEXT.JS · DRIZZLE · CF</span>
+            </div>
+            <h2>Fit Dash</h2>
+            <p>
+              Full-stack fitness, strength, and WHOOP recovery analytics dashboard built with Next.js,
+              TypeScript, Drizzle ORM, and Cloudflare Workers.
+            </p>
+            <div class="card-foot">
+              <div class="tags mono">
+                <span>Next.js</span>
+                <span>TypeScript</span>
+                <span>Drizzle</span>
+              </div>
+              <a href="https://github.com/yale-morrow/fit-dash" target="_blank" rel="noopener" class="link mono">View Code &rarr;</a>
+            </div>
+          </article>
 
-            <section id="projects">
-                <h2>Featured Projects</h2>
-                
-                <div class="projects-grid">
-                    <article class="glass-card project-card">
-                        <div class="card-content">
-                            <h3>The Daily Brief</h3>
-                            <p>A personal dashboard that aggregates news, school deadlines, and my daily schedule into a single view.</p>
-                            <div class="tags">
-                                <span>Python</span>
-                                <span>Playwright</span>
-                                <span>Automation</span>
-                            </div>
-                        </div>
-                        <div class="card-actions">
-                            <a href="https://github.com/yale-morrow/daily-brief" class="btn">View Code</a>
-                        </div>
-                    </article>
+          <article class="card">
+            <div class="card-top mono">
+              <span class="badge">AUTOMATION</span>
+              <span>PYTHON · PLAYWRIGHT</span>
+            </div>
+            <h2>The Daily Brief</h2>
+            <p>
+              A personal dashboard that pulls together news, school deadlines, and my daily schedule into one
+              clean view.
+            </p>
+            <div class="card-foot">
+              <div class="tags mono">
+                <span>Python</span>
+                <span>Playwright</span>
+                <span>Automation</span>
+              </div>
+              <a href="https://github.com/yale-morrow/daily-brief" target="_blank" rel="noopener" class="link mono">View Code &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
 
-                    <article class="glass-card project-card">
-                        <div class="card-content">
-                            <h3>Study Binder</h3>
-                            <p>Interactive folder system to keep track of classwork. Sorts by class using an integrated folder system.</p>
-                            <div class="tags">
-                                <span>HTML/CSS</span>
-                                <span>Python</span>
-                                <span>Flask</span>
-                                <span>SQLite</span>
-                            </div>
-                        </div>
-                        <div class="card-actions">
-                            <a href="https://github.com/yale-morrow/study-binder" class="btn">View Code</a>
-                        </div>
-                    </article>
-                    <article class="glass-card project-card">
-                        <div class="card-content">
-                            <h3>Calculator</h3>
-                            <p>Scientific with a clean and simple UI. Also has a built in graphing calculator using Desmos API.</p>
-                            <div class="tags">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                            </div>
-                        </div>
-                        <div class="card-actions">
-                            <a href="https://github.com/yale-morrow/Calculator_1.git" class="btn">View Code</a>
-                        </div>
-                    </article>
-                </div>
-            </section>
-        </main>
+      <section id="stack" class="panel">
+        <div class="panel-head mono">
+          <span>03 / WHAT I LIKE WORKING WITH</span>
+          <span>TOOLS &amp; INTERESTS</span>
+        </div>
+        <div class="stack-grid">
+          <div>
+            <div class="stack-label mono">CODE</div>
+            <div class="stack-val">Python, TypeScript / JavaScript, SQL (SQLite), PowerShell, Bash</div>
+          </div>
+          <div>
+            <div class="stack-label mono">SETUP</div>
+            <div class="stack-val">Linux (systemd, ufw), Docker, Caddy, Tailscale, Cloudflare</div>
+          </div>
+          <div>
+            <div class="stack-label mono">INTERESTS</div>
+            <div class="stack-val">Finance &amp; market mechanics, clean UIs, self-hosting, practical AI tools</div>
+          </div>
+        </div>
+      </section>
+    </main>
 
-        <footer>
-            <p>&copy; 2026 Yale Morrow.</p>
-        </footer>
-    </div>
-
+    <footer class="footer mono">
+      <span>&copy; 2026 Yale Morrow</span>
+      <span><a href="https://github.com/yale-morrow" target="_blank" rel="noopener">github.com/yale-morrow</a></span>
+    </footer>
+  </div>
 </body>
 </html>

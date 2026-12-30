@@ -1,7 +1,7 @@
 # Yale Morrow’s portfolio
 
-[Visit the site](https://yale-morrow.github.io/) for a short introduction to my work in finance and software. The project cards cover paper trading, DNS filtering, fitness tracking and student planning.
+[Visit the site](https://yale-morrow.github.io/) to explore six projects covering finance, automation, fitness, networking, student planning and quantum computing.
 
-The site is a static page. Open [index.html](index.html) in a browser to preview it or edit the file to change the copy and project links.
+Each card links to either the full public source or a runnable example in the [project showcase](https://github.com/yale-morrow/project-showcase).
 
-For runnable examples, see my [project showcase](https://github.com/yale-morrow/project-showcase).
+Open [index.html](index.html) in a browser to preview the page. The project descriptions, links and decorative line graphic live in that file. [style.css](style.css) controls the layout and colors. No build step is required.
